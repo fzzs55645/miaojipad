@@ -1,0 +1,10 @@
+[package]
+name = "miaojipad-core"
+version = "1.0.0"
+edition = "2021"
+description = "秒记记事本核心逻辑（编码、换行、查找替换、撤销栈）"
+license = "MIT"
+repository = "https://github.com/fzzs55645/miaojipad"
+
+[dependencies]
+encoding_rs = "0.8"
