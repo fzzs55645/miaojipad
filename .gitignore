@@ -1,0 +1,8 @@
+# Rust 构建产物
+/target/
+**/target/
+
+# 打包/分发产物
+/dist/
+*.exe
+*.pdb
