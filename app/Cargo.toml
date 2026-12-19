@@ -1,0 +1,27 @@
+[package]
+name = "miaojipad"
+version = "1.0.0"
+edition = "2021"
+description = "秒记 - 轻量原生 Windows 记事本替代品（Rust + OpenGL GPU 渲染）"
+license = "MIT"
+repository = "https://github.com/fzzs55645/miaojipad"
+
+[[bin]]
+name = "miaojipad"
+path = "src/main.rs"
+
+[dependencies]
+miaojipad-core = { path = "../core" }
+eframe = { version = "0.38", default-features = false, features = [
+    "glow",
+    "default_fonts",
+    "clipboard",
+    "accesskit",
+] }
+egui = "0.38"
+encoding_rs = "0.8"
+rfd = "0.18"
+arboard = "3"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_System_SystemInformation", "Win32_Foundation"] }
